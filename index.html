@@ -20,13 +20,13 @@ layout: base
 
     <div class="social-links">
       {% if site.compass.twitter_username %}
-      <a href="https://twitter.com/{{ site.compass.twitter_username }}" target="_blank">Twitter</a>
+      <a href="https://twitter.com/{{ site.compass.twitter_username }}" target="_blank" rel="noopener noreferrer">Twitter</a>
       {% endif %}
       {% if site.compass.twitter_username and site.compass.linkedin_username %}
       <span class="sep">&middot;</span>
       {% endif %}
       {% if site.compass.linkedin_username %}
-      <a href="https://linkedin.com/in/{{ site.compass.linkedin_username }}" target="_blank">LinkedIn</a>
+      <a href="https://linkedin.com/in/{{ site.compass.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       {% endif %}
       {% if site.compass.linkedin_username and site.compass.email %}
       <span class="sep">&middot;</span>

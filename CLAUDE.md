@@ -22,7 +22,7 @@ There are no tests, linters, or CI — pushes to the default branch are built an
 
 The whole site is driven by the `compass:` namespace in `_config.yml`. Editing personal info (logo path, author name, tagline, social usernames, email) is done there, not in templates. Two boolean flags toggle optional sections:
 
-- `compass.include_analytics` — when true, `_includes/head.html` pulls in `_includes/analytics.html` (empty placeholder; paste your GA snippet here).
+- `compass.include_analytics` — when true, `_includes/head.html` pulls in `_includes/analytics.html` (empty placeholder; paste your GA snippet here). The Content-Security-Policy `<meta>` in `head.html` sets `script-src 'none'`, so any analytics script also needs its hosts added there.
 - `compass.include_content` — when true, `index.html` pulls in `_includes/content.html` (empty placeholder; add free-form HTML/Markdown here).
 
 Both include files are intentionally empty so the flags act as a kill switch without needing template edits.
@@ -36,7 +36,7 @@ Render path:
 ## Conventions
 
 - Domain config lives in three places that must agree: `CNAME` (GitHub Pages domain), and `url` / `enforce_ssl` in `_config.yml`.
-- `exclude:` in `_config.yml` keeps repo metadata (`README.md`, `LICENSE`, `Gemfile*`, `CNAME`) out of `_site/`. Add new non-site files there.
+- `exclude:` in `_config.yml` keeps repo metadata (`README.md`, `CLAUDE.md`, `LICENSE`, `Gemfile*`, `CNAME`) out of `_site/`. Add new non-site files there.
 - SCSS variables (`$bg`, `$text`, `$accent`, `$border`) at the top of `assets/main.scss` are the design tokens — restyle through these rather than hardcoding colors further down.
 
 ## Behavioral Guidelines
