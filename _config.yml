@@ -24,7 +24,7 @@ compass:
   include_analytics: true
 
 # exclude
-exclude: ["CNAME", "Gemfile", "Gemfile.lock", "LICENSE", "README.md"]
+exclude: ["CNAME", "Gemfile", "Gemfile.lock", "LICENSE", "README.md", "CLAUDE.md"]
 
 # HTTPS enforcement
 url: https://jonlexa.com
